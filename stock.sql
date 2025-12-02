@@ -1,0 +1,2 @@
+﻿select t1.ItemName,isnull(t1.OpStock,0) as OpeningStock,isnull(t2.inw,0) as Inward,isnull(t3.Outward,0) as Outward,(isnull(t1.OpStock,0)+isnull(t2.inw,0)-isnull(t3.outward,0)) as Stock from Medicine as t1 left join (select MedName,isnull(sum(Quantity),0) outward from MedSale group by MedName) as t3 on t1.ItemName=t3.MedName left join (select ItemName,isnull(sum(QtyInward),0) inw from Inward group by ItemName) as t2 on t1.ItemName=t2.ItemName
+

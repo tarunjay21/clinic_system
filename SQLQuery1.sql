@@ -1,0 +1,1 @@
+﻿select t1.PCode,t1.PName,t1.Date,t2.* from MedSale2 t1 left join MedSale t2 on t1.BillNo=t2.BillNo   
