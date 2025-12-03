@@ -7,21 +7,21 @@ A simple and efficient **Clinic Management System** designed to manage patients,
 ## 🚀 Features
 
 - **Patient Management** – Add, update, view, and delete patient records  
-- **Doctor Management** – Manage doctor details, specialization, and availability  
-- **Appointment Scheduling** – Book, cancel, and reschedule appointments  
-- **Billing System** – Generate patient bills  
+- **Admin Management** – Manage doctor, receptionists and medical user details  
+- **Appointment Scheduling** – Check availability and book appointment by user   
+- **Billing System** – Generate patient medical bills  
 - **User Authentication** (optional) – Admin/User roles  
-- **Database Storage** – Proper structure for storing all data  
+- **Database Storage** – Proper structure for storing & managing all data  
 
 ---
 
 ## 🛠️ Tech Stack  
 *(Edit according to your project)*
 
-- **Frontend:** HTML, CSS, JavaScript / React  
-- **Backend:** Python (Flask/Django) / Node.js / Java  
-- **Database:** MySQL / PostgreSQL / SQLite  
-- **Tools:** Git, VS Code  
+- **Frontend:** HTML, CSS, JavaScript (Template)
+- **Backend:** C#, ASP .NET and MS SQL Server
+- **Database:** MS SQL Server
+- **Tools:** Visual Studio
 
 ---
 
